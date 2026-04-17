@@ -1,0 +1,12 @@
+{
+  "name": "remotion",
+  "version": "1.0.0",
+  "description": "Best practices for Remotion — video creation in React. Covers animations, timing, audio, 3D, captions, transitions, charts, and more.",
+  "author": {
+    "name": "remotion-dev"
+  },
+  "repository": "https://github.com/remotion-dev/remotion",
+  "homepage": "https://www.remotion.dev",
+  "license": "MIT",
+  "keywords": ["remotion", "video", "react", "animation", "composition", "rendering"]
+}

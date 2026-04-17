@@ -1,0 +1,25 @@
+{
+  "name": "remotion-skills",
+  "owner": {
+    "name": "remotion-dev"
+  },
+  "metadata": {
+    "description": "Claude skills for Remotion — programmatic video creation in React. Best practices, animations, timing, audio, captions, and more.",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "remotion",
+      "source": "./plugins/remotion",
+      "description": "Best practices for Remotion — video creation in React. 39 rule files covering animations, timing, audio, 3D, captions, transitions, charts, and rendering.",
+      "version": "1.0.0",
+      "category": "development",
+      "tags": ["remotion", "video", "react", "animation", "rendering", "composition"],
+      "author": { "name": "remotion-dev" },
+      "homepage": "https://www.remotion.dev",
+      "repository": "https://github.com/remotion-dev/remotion",
+      "license": "MIT"
+    }
+  ]
+}
